@@ -1,0 +1,1092 @@
+{
+  "pregunta2.dll": {
+    "/home/eliezer/universidad/lenguajes/parcial-2-lenguajes/pregunta2/pregunta2/Program.cs": {
+      "Program": {
+        "System.Void Program::Main()": {
+          "Lines": {
+            "6": 0,
+            "7": 0,
+            "8": 0,
+            "9": 0,
+            "10": 0,
+            "11": 0,
+            "12": 0,
+            "14": 0,
+            "15": 0,
+            "16": 0,
+            "17": 0,
+            "19": 0,
+            "20": 0,
+            "23": 0,
+            "24": 0,
+            "25": 0,
+            "26": 0,
+            "27": 0,
+            "28": 0,
+            "29": 0,
+            "30": 0,
+            "32": 0,
+            "33": 0,
+            "34": 0
+          },
+          "Branches": [
+            {
+              "Line": 19,
+              "Offset": 90,
+              "EndOffset": 94,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 0
+            },
+            {
+              "Line": 24,
+              "Offset": 112,
+              "EndOffset": 114,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 0
+            },
+            {
+              "Line": 24,
+              "Offset": 112,
+              "EndOffset": 116,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 0
+            },
+            {
+              "Line": 19,
+              "Offset": 90,
+              "EndOffset": 153,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 0
+            }
+          ]
+        },
+        "System.Boolean Program::ProcessCommand(System.String)": {
+          "Lines": {
+            "37": 5,
+            "38": 5,
+            "40": 5,
+            "41": 2,
+            "43": 3,
+            "45": 3,
+            "48": 2,
+            "49": 2,
+            "52": 0,
+            "53": 0,
+            "56": 0,
+            "57": 0,
+            "60": 1,
+            "61": 1,
+            "62": 1,
+            "64": 5
+          },
+          "Branches": [
+            {
+              "Line": 40,
+              "Offset": 18,
+              "EndOffset": 20,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 2
+            },
+            {
+              "Line": 40,
+              "Offset": 18,
+              "EndOffset": 27,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 3
+            },
+            {
+              "Line": 45,
+              "Offset": 55,
+              "EndOffset": 57,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 1
+            },
+            {
+              "Line": 45,
+              "Offset": 69,
+              "EndOffset": 71,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 1
+            },
+            {
+              "Line": 45,
+              "Offset": 55,
+              "EndOffset": 87,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 2
+            },
+            {
+              "Line": 45,
+              "Offset": 69,
+              "EndOffset": 102,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 0
+            },
+            {
+              "Line": 45,
+              "Offset": 83,
+              "EndOffset": 113,
+              "Path": 1,
+              "Ordinal": 7,
+              "Hits": 0
+            },
+            {
+              "Line": 45,
+              "Offset": 83,
+              "EndOffset": 124,
+              "Path": 0,
+              "Ordinal": 6,
+              "Hits": 1
+            }
+          ]
+        },
+        "System.Void Program::ProcessEval(System.String[])": {
+          "Lines": {
+            "67": 8,
+            "68": 8,
+            "69": 2,
+            "70": 2,
+            "71": 2,
+            "74": 6,
+            "75": 6,
+            "77": 6,
+            "78": 6,
+            "79": 3,
+            "80": 2,
+            "81": 1,
+            "82": 6,
+            "84": 4,
+            "85": 3,
+            "86": 5
+          },
+          "Branches": [
+            {
+              "Line": 68,
+              "Offset": 11,
+              "EndOffset": 13,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 2
+            },
+            {
+              "Line": 68,
+              "Offset": 11,
+              "EndOffset": 27,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 6
+            },
+            {
+              "Line": 77,
+              "Offset": 69,
+              "EndOffset": 71,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 3
+            },
+            {
+              "Line": 77,
+              "Offset": 69,
+              "EndOffset": 86,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 3
+            },
+            {
+              "Line": 77,
+              "Offset": 82,
+              "EndOffset": 96,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 2
+            },
+            {
+              "Line": 77,
+              "Offset": 82,
+              "EndOffset": 106,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 1
+            }
+          ]
+        },
+        "System.Void Program::ProcessMostrar(System.String[])": {
+          "Lines": {
+            "89": 7,
+            "90": 7,
+            "91": 2,
+            "92": 2,
+            "93": 2,
+            "96": 5,
+            "97": 5,
+            "99": 5,
+            "100": 5,
+            "101": 2,
+            "102": 2,
+            "103": 1,
+            "104": 5,
+            "106": 3,
+            "107": 3,
+            "108": 5
+          },
+          "Branches": [
+            {
+              "Line": 90,
+              "Offset": 11,
+              "EndOffset": 13,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 2
+            },
+            {
+              "Line": 90,
+              "Offset": 11,
+              "EndOffset": 27,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 5
+            },
+            {
+              "Line": 99,
+              "Offset": 69,
+              "EndOffset": 71,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 3
+            },
+            {
+              "Line": 99,
+              "Offset": 69,
+              "EndOffset": 86,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 2
+            },
+            {
+              "Line": 99,
+              "Offset": 82,
+              "EndOffset": 96,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 2
+            },
+            {
+              "Line": 99,
+              "Offset": 82,
+              "EndOffset": 106,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 1
+            }
+          ]
+        }
+      }
+    },
+    "/home/eliezer/universidad/lenguajes/parcial-2-lenguajes/pregunta2/pregunta2/Expresion.cs": {
+      "ExpresionesAritmeticas.Number": {
+        "System.Int32 ExpresionesAritmeticas.Number::get_Value()": {
+          "Lines": {
+            "29": 88
+          },
+          "Branches": []
+        },
+        "System.Int32 ExpresionesAritmeticas.Number::Evaluate()": {
+          "Lines": {
+            "36": 59
+          },
+          "Branches": []
+        },
+        "System.String ExpresionesAritmeticas.Number::ToInfix()": {
+          "Lines": {
+            "38": 29
+          },
+          "Branches": []
+        },
+        "System.Int32 ExpresionesAritmeticas.Number::Precedence()": {
+          "Lines": {
+            "40": 0
+          },
+          "Branches": []
+        },
+        "System.Void ExpresionesAritmeticas.Number::.ctor(System.Int32)": {
+          "Lines": {
+            "31": 85,
+            "32": 85,
+            "33": 85,
+            "34": 85
+          },
+          "Branches": []
+        }
+      },
+      "ExpresionesAritmeticas.BinaryOperation": {
+        "ExpresionesAritmeticas.OperatorType ExpresionesAritmeticas.BinaryOperation::get_Operator()": {
+          "Lines": {
+            "59": 75
+          },
+          "Branches": []
+        },
+        "ExpresionesAritmeticas.Expression ExpresionesAritmeticas.BinaryOperation::get_Left()": {
+          "Lines": {
+            "60": 71
+          },
+          "Branches": []
+        },
+        "ExpresionesAritmeticas.Expression ExpresionesAritmeticas.BinaryOperation::get_Right()": {
+          "Lines": {
+            "61": 71
+          },
+          "Branches": []
+        },
+        "System.Int32 ExpresionesAritmeticas.BinaryOperation::Evaluate()": {
+          "Lines": {
+            "71": 33,
+            "72": 33,
+            "73": 33,
+            "75": 33,
+            "76": 33,
+            "77": 17,
+            "78": 5,
+            "79": 7,
+            "80": 4,
+            "81": 0,
+            "82": 33,
+            "83": 32
+          },
+          "Branches": [
+            {
+              "Line": 75,
+              "Offset": 37,
+              "EndOffset": 60,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 17
+            },
+            {
+              "Line": 75,
+              "Offset": 37,
+              "EndOffset": 66,
+              "Path": 2,
+              "Ordinal": 2,
+              "Hits": 5
+            },
+            {
+              "Line": 75,
+              "Offset": 37,
+              "EndOffset": 72,
+              "Path": 3,
+              "Ordinal": 3,
+              "Hits": 7
+            },
+            {
+              "Line": 75,
+              "Offset": 37,
+              "EndOffset": 78,
+              "Path": 4,
+              "Ordinal": 4,
+              "Hits": 4
+            },
+            {
+              "Line": 75,
+              "Offset": 37,
+              "EndOffset": 84,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 0
+            }
+          ]
+        },
+        "System.String ExpresionesAritmeticas.BinaryOperation::ToInfix()": {
+          "Lines": {
+            "86": 19,
+            "87": 19,
+            "88": 19,
+            "89": 10,
+            "90": 3,
+            "91": 4,
+            "92": 2,
+            "93": 0,
+            "94": 19,
+            "96": 19,
+            "97": 19,
+            "100": 19,
+            "101": 19,
+            "103": 19,
+            "104": 3,
+            "106": 19,
+            "107": 3,
+            "109": 19,
+            "110": 19
+          },
+          "Branches": [
+            {
+              "Line": 87,
+              "Offset": 15,
+              "EndOffset": 38,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 10
+            },
+            {
+              "Line": 87,
+              "Offset": 15,
+              "EndOffset": 47,
+              "Path": 2,
+              "Ordinal": 2,
+              "Hits": 3
+            },
+            {
+              "Line": 87,
+              "Offset": 15,
+              "EndOffset": 56,
+              "Path": 3,
+              "Ordinal": 3,
+              "Hits": 4
+            },
+            {
+              "Line": 87,
+              "Offset": 15,
+              "EndOffset": 65,
+              "Path": 4,
+              "Ordinal": 4,
+              "Hits": 2
+            },
+            {
+              "Line": 87,
+              "Offset": 15,
+              "EndOffset": 74,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 0
+            },
+            {
+              "Line": 103,
+              "Offset": 148,
+              "EndOffset": 150,
+              "Path": 0,
+              "Ordinal": 5,
+              "Hits": 3
+            },
+            {
+              "Line": 103,
+              "Offset": 148,
+              "EndOffset": 167,
+              "Path": 1,
+              "Ordinal": 6,
+              "Hits": 19
+            },
+            {
+              "Line": 106,
+              "Offset": 173,
+              "EndOffset": 175,
+              "Path": 0,
+              "Ordinal": 7,
+              "Hits": 3
+            },
+            {
+              "Line": 106,
+              "Offset": 173,
+              "EndOffset": 192,
+              "Path": 1,
+              "Ordinal": 8,
+              "Hits": 19
+            }
+          ]
+        },
+        "System.Boolean ExpresionesAritmeticas.BinaryOperation::NeedsParenthesis(ExpresionesAritmeticas.Expression,System.Boolean)": {
+          "Lines": {
+            "116": 38,
+            "117": 38,
+            "118": 28,
+            "120": 10,
+            "121": 10,
+            "124": 10,
+            "125": 4,
+            "129": 6,
+            "130": 2,
+            "132": 2,
+            "133": 2,
+            "134": 0,
+            "136": 4,
+            "137": 38
+          },
+          "Branches": [
+            {
+              "Line": 117,
+              "Offset": 15,
+              "EndOffset": 17,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 28
+            },
+            {
+              "Line": 117,
+              "Offset": 15,
+              "EndOffset": 21,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 10
+            },
+            {
+              "Line": 124,
+              "Offset": 43,
+              "EndOffset": 45,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 4
+            },
+            {
+              "Line": 124,
+              "Offset": 43,
+              "EndOffset": 49,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 6
+            },
+            {
+              "Line": 129,
+              "Offset": 51,
+              "EndOffset": 53,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 3
+            },
+            {
+              "Line": 129,
+              "Offset": 51,
+              "EndOffset": 59,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 3
+            },
+            {
+              "Line": 129,
+              "Offset": 64,
+              "EndOffset": 66,
+              "Path": 0,
+              "Ordinal": 6,
+              "Hits": 2
+            },
+            {
+              "Line": 132,
+              "Offset": 74,
+              "EndOffset": 76,
+              "Path": 0,
+              "Ordinal": 8,
+              "Hits": 1
+            },
+            {
+              "Line": 132,
+              "Offset": 74,
+              "EndOffset": 87,
+              "Path": 1,
+              "Ordinal": 9,
+              "Hits": 1
+            },
+            {
+              "Line": 132,
+              "Offset": 92,
+              "EndOffset": 94,
+              "Path": 0,
+              "Ordinal": 10,
+              "Hits": 2
+            },
+            {
+              "Line": 132,
+              "Offset": 92,
+              "EndOffset": 98,
+              "Path": 1,
+              "Ordinal": 11,
+              "Hits": 0
+            },
+            {
+              "Line": 129,
+              "Offset": 64,
+              "EndOffset": 99,
+              "Path": 1,
+              "Ordinal": 7,
+              "Hits": 4
+            }
+          ]
+        },
+        "System.Int32 ExpresionesAritmeticas.BinaryOperation::Precedence()": {
+          "Lines": {
+            "140": 20,
+            "141": 20,
+            "142": 20,
+            "143": 8,
+            "144": 3,
+            "145": 7,
+            "146": 2,
+            "147": 0,
+            "148": 20,
+            "149": 20
+          },
+          "Branches": [
+            {
+              "Line": 141,
+              "Offset": 13,
+              "EndOffset": 36,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 8
+            },
+            {
+              "Line": 141,
+              "Offset": 13,
+              "EndOffset": 40,
+              "Path": 2,
+              "Ordinal": 2,
+              "Hits": 3
+            },
+            {
+              "Line": 141,
+              "Offset": 13,
+              "EndOffset": 44,
+              "Path": 3,
+              "Ordinal": 3,
+              "Hits": 7
+            },
+            {
+              "Line": 141,
+              "Offset": 13,
+              "EndOffset": 48,
+              "Path": 4,
+              "Ordinal": 4,
+              "Hits": 2
+            },
+            {
+              "Line": 141,
+              "Offset": 13,
+              "EndOffset": 52,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 0
+            }
+          ]
+        },
+        "System.Void ExpresionesAritmeticas.BinaryOperation::.ctor(ExpresionesAritmeticas.OperatorType,ExpresionesAritmeticas.Expression,ExpresionesAritmeticas.Expression)": {
+          "Lines": {
+            "63": 47,
+            "64": 47,
+            "65": 47,
+            "66": 47,
+            "67": 47,
+            "68": 47
+          },
+          "Branches": []
+        }
+      }
+    },
+    "/home/eliezer/universidad/lenguajes/parcial-2-lenguajes/pregunta2/pregunta2/Parser.cs": {
+      "ExpresionesAritmeticas.Parser": {
+        "ExpresionesAritmeticas.Expression ExpresionesAritmeticas.Parser::ParsePrefix(System.String[])": {
+          "Lines": {
+            "12": 16,
+            "13": 16,
+            "14": 1,
+            "16": 15,
+            "17": 15,
+            "19": 13,
+            "20": 1,
+            "22": 12,
+            "23": 12
+          },
+          "Branches": [
+            {
+              "Line": 13,
+              "Offset": 8,
+              "EndOffset": 10,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 1
+            },
+            {
+              "Line": 13,
+              "Offset": 8,
+              "EndOffset": 21,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 15
+            },
+            {
+              "Line": 19,
+              "Offset": 43,
+              "EndOffset": 45,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 1
+            },
+            {
+              "Line": 19,
+              "Offset": 43,
+              "EndOffset": 56,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 12
+            }
+          ]
+        },
+        "ExpresionesAritmeticas.Expression ExpresionesAritmeticas.Parser::ParsePrefixRecursive(System.String[],System.Int32&)": {
+          "Lines": {
+            "26": 47,
+            "27": 47,
+            "28": 0,
+            "30": 47,
+            "33": 47,
+            "34": 16,
+            "35": 16,
+            "36": 16,
+            "37": 16,
+            "38": 16,
+            "42": 31,
+            "43": 29,
+            "44": 29,
+            "47": 2,
+            "48": 45
+          },
+          "Branches": [
+            {
+              "Line": 27,
+              "Offset": 13,
+              "EndOffset": 15,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 0
+            },
+            {
+              "Line": 27,
+              "Offset": 13,
+              "EndOffset": 26,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 47
+            },
+            {
+              "Line": 33,
+              "Offset": 48,
+              "EndOffset": 50,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 16
+            },
+            {
+              "Line": 33,
+              "Offset": 48,
+              "EndOffset": 92,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 31
+            },
+            {
+              "Line": 42,
+              "Offset": 104,
+              "EndOffset": 106,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 29
+            },
+            {
+              "Line": 42,
+              "Offset": 104,
+              "EndOffset": 117,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 2
+            }
+          ]
+        },
+        "ExpresionesAritmeticas.Expression ExpresionesAritmeticas.Parser::ParsePostfix(System.String[])": {
+          "Lines": {
+            "54": 16,
+            "55": 16,
+            "56": 1,
+            "58": 15,
+            "60": 144,
+            "61": 51,
+            "62": 51,
+            "63": 18,
+            "65": 18,
+            "66": 1,
+            "69": 17,
+            "70": 17,
+            "72": 17,
+            "73": 17,
+            "74": 17,
+            "75": 33,
+            "76": 31,
+            "77": 31,
+            "78": 31,
+            "80": 2,
+            "81": 2,
+            "83": 48,
+            "85": 12,
+            "86": 1,
+            "88": 11,
+            "89": 11
+          },
+          "Branches": [
+            {
+              "Line": 55,
+              "Offset": 8,
+              "EndOffset": 10,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 1
+            },
+            {
+              "Line": 55,
+              "Offset": 8,
+              "EndOffset": 21,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 15
+            },
+            {
+              "Line": 60,
+              "Offset": 197,
+              "EndOffset": 37,
+              "Path": 1,
+              "Ordinal": 9,
+              "Hits": 51
+            },
+            {
+              "Line": 62,
+              "Offset": 54,
+              "EndOffset": 56,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 18
+            },
+            {
+              "Line": 65,
+              "Offset": 70,
+              "EndOffset": 72,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 1
+            },
+            {
+              "Line": 65,
+              "Offset": 70,
+              "EndOffset": 90,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 17
+            },
+            {
+              "Line": 62,
+              "Offset": 54,
+              "EndOffset": 136,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 33
+            },
+            {
+              "Line": 75,
+              "Offset": 149,
+              "EndOffset": 151,
+              "Path": 0,
+              "Ordinal": 6,
+              "Hits": 31
+            },
+            {
+              "Line": 75,
+              "Offset": 149,
+              "EndOffset": 169,
+              "Path": 1,
+              "Ordinal": 7,
+              "Hits": 2
+            },
+            {
+              "Line": 60,
+              "Offset": 197,
+              "EndOffset": 202,
+              "Path": 0,
+              "Ordinal": 8,
+              "Hits": 12
+            },
+            {
+              "Line": 85,
+              "Offset": 218,
+              "EndOffset": 220,
+              "Path": 0,
+              "Ordinal": 10,
+              "Hits": 1
+            },
+            {
+              "Line": 85,
+              "Offset": 218,
+              "EndOffset": 231,
+              "Path": 1,
+              "Ordinal": 11,
+              "Hits": 11
+            }
+          ]
+        },
+        "System.Boolean ExpresionesAritmeticas.Parser::IsOperator(System.String)": {
+          "Lines": {
+            "95": 98,
+            "96": 98,
+            "97": 98
+          },
+          "Branches": [
+            {
+              "Line": 96,
+              "Offset": 12,
+              "EndOffset": 14,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 77
+            },
+            {
+              "Line": 96,
+              "Offset": 25,
+              "EndOffset": 27,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 73
+            },
+            {
+              "Line": 96,
+              "Offset": 38,
+              "EndOffset": 40,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 67
+            },
+            {
+              "Line": 96,
+              "Offset": 12,
+              "EndOffset": 55,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 34
+            },
+            {
+              "Line": 96,
+              "Offset": 25,
+              "EndOffset": 55,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 34
+            },
+            {
+              "Line": 96,
+              "Offset": 38,
+              "EndOffset": 55,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 34
+            },
+            {
+              "Line": 96,
+              "Offset": 51,
+              "EndOffset": 55,
+              "Path": 1,
+              "Ordinal": 7,
+              "Hits": 34
+            },
+            {
+              "Line": 96,
+              "Offset": 51,
+              "EndOffset": 59,
+              "Path": 0,
+              "Ordinal": 6,
+              "Hits": 64
+            }
+          ]
+        },
+        "ExpresionesAritmeticas.OperatorType ExpresionesAritmeticas.Parser::GetOperatorType(System.String)": {
+          "Lines": {
+            "103": 33,
+            "104": 33,
+            "105": 33,
+            "106": 20,
+            "107": 4,
+            "108": 6,
+            "109": 3,
+            "110": 0,
+            "111": 33,
+            "112": 33
+          },
+          "Branches": [
+            {
+              "Line": 104,
+              "Offset": 16,
+              "EndOffset": 18,
+              "Path": 0,
+              "Ordinal": 0,
+              "Hits": 13
+            },
+            {
+              "Line": 104,
+              "Offset": 29,
+              "EndOffset": 31,
+              "Path": 0,
+              "Ordinal": 2,
+              "Hits": 9
+            },
+            {
+              "Line": 104,
+              "Offset": 42,
+              "EndOffset": 44,
+              "Path": 0,
+              "Ordinal": 4,
+              "Hits": 3
+            },
+            {
+              "Line": 104,
+              "Offset": 16,
+              "EndOffset": 59,
+              "Path": 1,
+              "Ordinal": 1,
+              "Hits": 20
+            },
+            {
+              "Line": 104,
+              "Offset": 29,
+              "EndOffset": 63,
+              "Path": 1,
+              "Ordinal": 3,
+              "Hits": 4
+            },
+            {
+              "Line": 104,
+              "Offset": 42,
+              "EndOffset": 67,
+              "Path": 1,
+              "Ordinal": 5,
+              "Hits": 6
+            },
+            {
+              "Line": 104,
+              "Offset": 55,
+              "EndOffset": 71,
+              "Path": 1,
+              "Ordinal": 7,
+              "Hits": 3
+            },
+            {
+              "Line": 104,
+              "Offset": 55,
+              "EndOffset": 75,
+              "Path": 0,
+              "Ordinal": 6,
+              "Hits": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}
